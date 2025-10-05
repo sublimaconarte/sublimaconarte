@@ -1,0 +1,8 @@
+sublimaconarte/
+├── public/
+│   └── index.html         # Copia el código del frontend modificado aquí
+├── netlify/
+│   └── functions/
+│       └── create-checkout-session.js   # Código backend para Stripe
+├── package.json
+└── netlify.toml
